@@ -2,18 +2,18 @@
 # To learn more about the format of this file, see https://docs.trunk.io/reference/trunk-yaml
 version: 0.1
 cli:
-  version: 1.29.0
+  version: 1.31.0
 # Trunk provides extensibility via plugins. (https://docs.trunk.io/plugins)
 plugins:
   sources:
     - id: trunk
-      ref: v1.11.0
+      ref: v1.12.0
       uri: "https://github.com/trunk-io/plugins"
 # Many linters and tools depend on runtimes - configure them here. (https://docs.trunk.io/runtimes)
 runtimes:
   enabled:
     - go@1.21.0
-    - node@22.16.0
+    - node@22.18.0
     - python@>3.10.8
   definitions:
     - type: python
@@ -28,11 +28,11 @@ lint:
     - black
   enabled:
     - shfmt@3.15.0
-    - actionlint@1.7.12
-    - trufflehog@3.100.1
-    - osv-scanner@2.7.1
+    - actionlint@1.17.1
+    - trufflehog@3.100.2
+    - osv-scanner@2.8.0
     - markdownlint@0.50.1
-    - hadolint@2.16.1
+    - hadolint@2.17.0
     - cspell@10.7.0
     - gitleaks@8.30.1
     - pre-commit-hooks@4.6.0
@@ -40,10 +40,10 @@ lint:
     - checkov@3.4.15
     - trivy@0.77.0
     - git-diff-check
-    - prettier@3.10.2
+    - prettier@3.10.3
     - shellcheck@0.12.0
     - yamllint@1.38.0
-    - ruff@0.17.7
+    - ruff@0.17.8
   ignore:
     - linters: [ALL]
       paths:
